@@ -18,7 +18,7 @@ Open to part-time or remote work until the end of March 2027, before I start ser
 
 - **[Infrastructures](https://github.com/DanielDaCool/Infrastructures)**: FRC swerve library in Java/WPILib. Path follower, swerve kinematics, and pose estimation that fuses odometry with Limelight, PhotonVision or QuestNav. 54 unit tests and a swerve physics simulation; tested in simulation only, not yet on a robot.
 - **[nutrition-app](https://github.com/DanielDaCool/nutrition-app)**: Flutter food, weight and calorie tracker for Android and the web. Calorie targets adjust weekly from the weight trend (Kalman-smoothed estimate); offline Hebrew and English meal-text parsing. CI, tests and tagged releases. Vibe-coded: Claude wrote almost all of the code.
-- **[ScoutLy](https://github.com/DanielDaCool/ScoutingAppForSchool)**: Android FRC scouting app in Java. Firebase login and sync, admin task assignments, event data from The Blue Alliance API, team stats and match predictions.
+- **[ScoutLy](https://github.com/DanielDaCool/ScoutLy)**: Android FRC scouting app in Java. Firebase login and sync, admin task assignments, event data from The Blue Alliance API, team stats and match predictions.
 
 ## Open source
 
